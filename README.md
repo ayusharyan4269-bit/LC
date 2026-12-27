@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ayusharyan4269-bit/LC/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/ayusharyan4269-bit/LC/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayusharyan4269-bit/LC/tree/master/0209-minimum-size-subarray-sum) |
+| [0485-max-consecutive-ones](https://github.com/ayusharyan4269-bit/LC/tree/master/0485-max-consecutive-ones) |
 | [0904-fruit-into-baskets](https://github.com/ayusharyan4269-bit/LC/tree/master/0904-fruit-into-baskets) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/ayusharyan4269-bit/LC/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/ayusharyan4269-bit/LC/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
